@@ -1,0 +1,46 @@
+{
+  "users": [
+    {
+      "id": "1775642467475",
+      "username": "royal",
+      "password": "123456",
+      "createdAt": "2026-04-08T10:01:07.475Z"
+    },
+    {
+      "id": "1775642505005",
+      "username": "lachi",
+      "password": "123456",
+      "createdAt": "2026-04-08T10:01:45.005Z"
+    }
+  ],
+  "messages": [
+    {
+      "id": "1775642515624",
+      "userId": "1775642505005",
+      "username": "lachi",
+      "text": "Hi",
+      "timestamp": "2026-04-08T10:01:55.624Z"
+    },
+    {
+      "id": "1775642527784",
+      "userId": "1775642505005",
+      "username": "lachi",
+      "text": "Where are you",
+      "timestamp": "2026-04-08T10:02:07.784Z"
+    },
+    {
+      "id": "1775642533509",
+      "userId": "1775642467475",
+      "username": "royal",
+      "text": "Hi",
+      "timestamp": "2026-04-08T10:02:13.509Z"
+    },
+    {
+      "id": "1775642537611",
+      "userId": "1775642467475",
+      "username": "royal",
+      "text": "I am here",
+      "timestamp": "2026-04-08T10:02:17.611Z"
+    }
+  ]
+}
