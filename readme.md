@@ -2,10 +2,6 @@
 
 A full-stack real-time chat application built with React, Node.js, Express, and Socket.io. Features user authentication, live messaging, message history, and online user tracking.
 
-![Chat App](https://img.shields.io/badge/React-18.2.0-61dafb?logo=react)
-![Node.js](https://img.shields.io/badge/Node.js-Express-green?logo=node.js)
-![Socket.io](https://img.shields.io/badge/Socket.io-Real--time-black?logo=socket.io)
-
 ## ✨ Features
 
 - **User Authentication**: Register and login functionality
@@ -183,13 +179,6 @@ chat-app/
 6. Use environment variables for configuration
 7. Switch to a proper database (MongoDB, PostgreSQL)
 
-## 📚 Learning Resources
-
-- [Socket.io Documentation](https://socket.io/docs/)
-- [React Documentation](https://react.dev/)
-- [Express.js Guide](https://expressjs.com/)
-- [WebSocket Basics](https://developer.mozilla.org/en-US/docs/Web/API/WebSockets_API)
-
 ## 🐛 Troubleshooting
 
 **Server won't start:**
@@ -222,11 +211,11 @@ chat-app/
 
 When adding this to your resume, highlight:
 
-✅ "Built a full-stack real-time chat application with React and Node.js"
-✅ "Implemented WebSocket connections using Socket.io for instant messaging"
-✅ "Designed RESTful API endpoints for user authentication and data retrieval"
-✅ "Created responsive UI with modern CSS animations and gradients"
-✅ "Managed application state and real-time data synchronization"
+"Built a full-stack real-time chat application with React and Node.js"
+"Implemented WebSocket connections using Socket.io for instant messaging"
+"Designed RESTful API endpoints for user authentication and data retrieval"
+"Created responsive UI with modern CSS animations and gradients"
+"Managed application state and real-time data synchronization"
 
 ## 📄 License
 
